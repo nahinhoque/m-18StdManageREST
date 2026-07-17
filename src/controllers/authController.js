@@ -2,8 +2,8 @@ import Admin from '../models/Admin.js';
 import { generateToken } from '../utils/generateToken.js';
 import { successResponse, errorResponse } from '../utils/response.js';
 
-// @desc    Register a new admin account
-// @route   POST /api/auth/register
+// Register a new admin account
+// POST /api/auth/register
 export const register = async (req, res, next) => {
   try {
     const { name, email, password } = req.body;
@@ -30,10 +30,10 @@ export const register = async (req, res, next) => {
   }
 };
 
-// @desc    Log in an existing admin
-// @route   POST /api/auth/login
+// Log in an existing admin
+// POST /api/auth/login
 export const login = async (req, res, next) => {
-  try { // Start of try-catch block
+  try {
     const { email, password } = req.body;
 
     if (!email || !password) { // Validate presence of email and password
@@ -62,8 +62,8 @@ export const login = async (req, res, next) => {
   }
 };
 
-// @desc    Get the currently logged-in admin's profile
-// @route   GET /api/auth/me
+// Get the currently logged-in admin's profile
+// GET /api/auth/me
 export const getMe = async (req, res, next) => {
   try {
     // Find the admin by ID extracted from the auth middleware 

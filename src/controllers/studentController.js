@@ -2,8 +2,8 @@ import mongoose from 'mongoose';
 import Student from '../models/student.js';
 import { successResponse, errorResponse } from '../utils/response.js';
 
-// @desc    Create a new student
-// @route   POST /api/students
+// Create a new student
+// POST /api/students
 // Define function to create a new student
 export const createStudent = async (req, res, next) => {
   try {
@@ -15,8 +15,8 @@ export const createStudent = async (req, res, next) => {
   }
 };
 
-// @desc    Get all students
-// @route   GET /api/students
+// Get all students
+// GET /api/students
 // Define function to fetch all students
 export const getAllStudents = async (req, res, next) => {
   try {
@@ -28,8 +28,8 @@ export const getAllStudents = async (req, res, next) => {
   }
 };
 
-// @desc    Get a single student by ID
-// @route   GET /api/students/:id
+// Get a single student by ID
+// GET /api/students/:id
 // Define function to fetch a student by ID
 export const getStudentById = async (req, res, next) => {
   try {
@@ -51,8 +51,8 @@ export const getStudentById = async (req, res, next) => {
   }
 };
 
-// @desc    Update a student
-// @route   PUT /api/students/:id
+// Update a student
+// PUT /api/students/:id
 // Define function to update a student
 export const updateStudent = async (req, res, next) => {
   try {
@@ -77,8 +77,8 @@ export const updateStudent = async (req, res, next) => {
   }
 };
 
-// @desc    Delete a student
-// @route   DELETE /api/students/:id
+// Delete a student
+// DELETE /api/students/:id
 // Define function to delete a student
 export const deleteStudent = async (req, res, next) => {
   try {
@@ -133,10 +133,10 @@ const register = async (req, res, next) => {
   }
 };
 
-// @desc    Log in an existing student
-// @route   POST /api/auth/login
+// Log in an existing student
+// POST /api/auth/login
 export const login = async (req, res, next) => {
-  try { // Start of try-catch block
+  try {
     const { email, password } = req.body;
 
     if (!email || !password) { // Validate input presence
@@ -165,8 +165,8 @@ export const login = async (req, res, next) => {
   }
 };
 
-// @desc    Get the currently logged-in student's profile
-// @route   GET /api/auth/me
+// Get the currently logged-in student's profile
+// GET /api/auth/me
 export const getMe = async (req, res, neexportxt) => {
   try {
     // Fetch student by ID from request object
